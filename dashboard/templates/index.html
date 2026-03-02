@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }} - Discord Analytics</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 StatTrack</h1>
+            <p class="subtitle">Discord Analytics Dashboard</p>
+        </header>
+        
+        <main>
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Messages</h3>
+                    <p class="stat-value" id="total-messages">-</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Voice Time</h3>
+                    <p class="stat-value" id="voice-time">-</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Active Users</h3>
+                    <p class="stat-value" id="active-users">-</p>
+                </div>
+            </section>
+            
+            <section class="charts">
+                <div class="chart-container">
+                    <h2>Activity Over Time</h2>
+                    <canvas id="activityChart"></canvas>
+                </div>
+            </section>
+            
+            <section class="tables">
+                <div class="table-container">
+                    <h2>🏆 Top Users</h2>
+                    <table id="leaderboard">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>User</th>
+                                <th>Messages</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td colspan="3">Loading...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="table-container">
+                    <h2>📢 Top Channels</h2>
+                    <table id="channels">
+                        <thead>
+                            <tr>
+                                <th>Channel</th>
+                                <th>Messages</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td colspan="2">Loading...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>Powered by StatTrack 🎯</p>
+        </footer>
+    </div>
+    
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
